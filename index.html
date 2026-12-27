@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이지보일러 사용법</title>
+<meta name="description" content="버튼 누르는 순서, 에러 조치, 물 보충 방법을 휴대폰에서 바로 확인할 수 있습니다. 개인이 정리한 자료입니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="이지보일러 사용법">
+<meta property="og:description" content="버튼 누르는 순서, 에러 조치, 물 보충 방법을 휴대폰에서 바로 확인할 수 있습니다. 개인이 정리한 자료입니다.">
+<meta property="og:url" content="https://lordmst.github.io/easy-boiler/">
+<meta name="claude:search" content="이지보일러(EASY 전기보일러) 사용설명서를 휴대폰에서 보기 좋게 정리한 한국어 안내 페이지. 첫 화면의 사용법, 에러·고장, 관리·설치 탭 가운데 사용법에서 하고 싶은 일을 고르면 단계별 설명과 함께 보일러 조작부 그림에서 그 버튼이 눌리는 모습을 차례로 보여 준다. E1~E5 에러 조치, 물 보충, 겨울·여름 관리, 용량표도 있다. 흰 바탕에 회색 본체와 남색 조작부, 빨간 숫자 표시. 전기보일러 매뉴얼, 사용 가이드.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light;--bg:#fff;--card:#f3f4f6;--ink:#191c20;--sub:#5d6875;--line:#e2e5e9;--warn:#fff1c9;--cool:#e3effb;--navy:#141d33;--gold:#b9a56a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#111418;--card:#1c2026;--ink:#eef1f4;--sub:#a3adb9;--line:#2b313a;--warn:#3a3112;--cool:#14283a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#111418;--card:#1c2026;--ink:#eef1f4;--sub:#a3adb9;--line:#2b313a;--warn:#3a3112;--cool:#14283a}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;-webkit-text-size-adjust:100%}
+main{--gx:clamp(14px,4.5vw,20px);max-width:560px;margin:auto;padding:0 var(--gx) 24px}
+h1,h2,h3,p,ol,ul{margin:0}h1{font-size:28px;line-height:1.25;font-weight:800;letter-spacing:-.02em}
+h2{font-size:21px;line-height:1.3;font-weight:800;letter-spacing:-.01em;margin:36px 0 10px}h3{font-size:18px;line-height:1.35;font-weight:700}
+ol,ul{padding-left:1.3em}li+li{margin-top:8px}b{font-weight:700}a{color:inherit}
+button,.row,.codes a,.back{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #ffb000;outline-offset:2px}
+.sub{color:var(--sub);margin-top:6px}.tip{font-size:14px;color:var(--sub);margin-top:14px;line-height:1.5}
+.k{display:inline-block;background:#1f4a3a;color:#fff;border-radius:99px;padding:0 10px;font-weight:600;font-size:15px;line-height:1.6}.k.r{background:#c5272d}
+.chip{font-style:normal;width:60px;height:60px;border-radius:16px;background:var(--navy);border:1.5px solid var(--gold);display:grid;place-items:center}
+.chip svg{width:44px;height:28px}
+.chip.pw::before{content:"전원";width:44px;height:44px;border-radius:50%;background:#c5272d;border:2px solid #ffb8b4;color:#fff;font-size:13px;font-weight:700;line-height:40px;text-align:center}
+.box2{background:var(--card);border-radius:16px;padding:14px 16px;margin-top:16px;font-size:16px}.box2 p+p{margin-top:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+
+<style>
+#v-home h1{font-size:24px;padding-top:14px}
+.tabs{background:var(--bg);padding:8px 0 6px}
+.tabs div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--card);border-radius:14px;padding:4px}
+.tabs a{min-height:44px;display:grid;place-items:center;border-radius:11px;text-decoration:none;font-size:16px;font-weight:600;color:var(--sub)}
+.tabs a[aria-current=page]{background:var(--ink);color:var(--bg);font-weight:700}
+#v-home{display:flex;flex-direction:column;min-height:calc(100vh - 24px);min-height:calc(100dvh - 24px)}
+#p-home{flex:1;display:grid;grid-auto-rows:minmax(0,1fr);max-height:620px}
+.row{--c:clamp(44px,7.4vh,62px);display:grid;grid-template-columns:var(--c) minmax(0,1fr) 10px;gap:12px;align-items:center;padding:6px 0;text-decoration:none}
+.row .chip{width:var(--c);height:var(--c);border-radius:calc(var(--c)*.27)}.row .chip svg{width:calc(var(--c)*.74);height:calc(var(--c)*.47)}.row .chip.pw::before{width:calc(var(--c)*.75);height:calc(var(--c)*.75);line-height:calc(var(--c)*.75 - 4px)}
+.row b{display:block;font-size:clamp(16.5px,2.6vh,19px);line-height:1.3}.row small{display:block;font-size:14.5px;color:var(--sub);line-height:1.35;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row::after{content:"";width:8px;height:8px;border:solid var(--sub);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.row.t{grid-template-columns:minmax(0,1fr) 10px;padding:11px 0;border-bottom:1px solid var(--line)}
+.codes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.codes button{background:var(--navy);border:1.5px solid var(--gold);border-radius:14px;padding:10px 0 8px;color:#fff;font:inherit;font-size:13px;line-height:1.2;cursor:pointer;touch-action:manipulation}
+.codes svg{display:block;width:40px;height:25px;margin:0 auto 6px}.codes [aria-pressed=true]{outline:3px solid #ffd23f;outline-offset:2px}
+.ans{background:var(--card);border-radius:16px;padding:14px 16px;min-height:158px;margin:12px 0 2px}.ans p{font-size:16px;margin-top:4px}
+.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:99px;padding:1px 9px;margin-left:8px;vertical-align:2px;background:var(--card);color:var(--sub)}.tag.me{background:#1c4a33;color:#fff}
+.lnk{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:99px;background:var(--bg);font-size:15px;font-weight:600;text-decoration:none}
+</style>
+<section id="v-home">
+<h1>이지보일러 사용법</h1>
+<nav class="tabs" aria-label="내용 고르기"><div><a id="tb-home" href="#home">사용법</a><a id="tb-errors" href="#errors">에러·고장</a><a id="tb-care" href="#care">관리·설치</a></div></nav>
+<div id="p-home">
+<a class="row" href="#room"><i class="chip"><svg data-s="22" viewBox="0 0 64 40"></svg></i><span><b>방을 원하는 온도로 맞추고 싶어요</b><small>그 온도가 되면 알아서 멈춥니다</small></span></a>
+<a class="row" href="#floor"><i class="chip"><svg data-s="65" viewBox="0 0 64 40"></svg></i><span><b>바닥을 계속 뜨끈하게 하고 싶어요</b><small>따뜻한 물이 바닥을 계속 돕니다</small></span></a>
+<a class="row" href="#power"><i class="chip pw"></i><span><b>보일러를 켜거나 끄고 싶어요</b><small>빨간 전원 버튼만 누르면 됩니다</small></span></a>
+<a class="row" href="#away"><i class="chip"><svg data-s="F7" viewBox="0 0 64 40"></svg></i><span><b>집을 비워요</b><small>끄지 않고 약하게만 틀어 둡니다</small></span></a>
+<a class="row" href="#later"><i class="chip"><svg data-s="P4" viewBox="0 0 64 40"></svg></i><span><b>나중에 켜지게 하고 싶어요</b><small>예: 3시간 뒤에 켜지게</small></span></a>
+<a class="row" href="#interval"><i class="chip"><svg data-s="P1" viewBox="0 0 64 40"></svg></i><span><b>잠깐씩만 틀고 싶어요</b><small>예: 1시간마다 15분만 켜지게</small></span></a>
+</div>
+<div id="p-errors" hidden>
+<p class="sub" style="margin:2px 0 8px">보일러 화면에 뜬 글자를 누르십시오.</p>
+<div class="codes" id="codes"><button data-e="E1" aria-pressed="false"><svg data-s="E1" viewBox="0 0 64 40"></svg>과열</button><button data-e="E2" aria-pressed="false"><svg data-s="E2" viewBox="0 0 64 40"></svg>수온센서</button><button data-e="E3" aria-pressed="false"><svg data-s="E3" viewBox="0 0 64 40"></svg>물 부족</button><button data-e="E4" aria-pressed="false"><svg data-s="E4" viewBox="0 0 64 40"></svg>실내센서</button><button data-e="E5" aria-pressed="false"><svg data-s="E5" viewBox="0 0 64 40"></svg>룸콘</button></div>
+<div class="ans" aria-live="polite">
+<p id="e-none" class="sub" style="margin:0">글자를 누르면 여기에 조치 방법이 나옵니다. 글자는 ‘수온설정’ 창에 뜨고, 경보가 울리며 모든 기능이 멈춥니다.</p>
+<div id="e-E1" hidden><h3>E1 과열<span class="tag me">직접 조치</span></h3><p>전원을 끄고 식힌 뒤 다시 켭니다. 자꾸 반복되면 물이 돌지 않는 것입니다.</p><a class="lnk" href="#cold">물이 돌지 않을 때 점검 순서</a></div>
+<div id="e-E2" hidden><h3>E2 수온센서 이상<span class="tag">A/S 문의</span></h3><p>센서 단락·손상 점검과 교체가 필요합니다. A/S센터에 연락하십시오.</p></div>
+<div id="e-E3" hidden><h3>E3 물 부족<span class="tag me">직접 조치</span></h3><p>물통에 적정수위까지 물을 보충합니다.</p><a class="lnk" href="#water">물 보충하는 방법</a></div>
+<div id="e-E4" hidden><h3>E4 실내온도센서 이상<span class="tag">A/S 문의</span></h3><p>센서선 단락 점검과 센서 교체가 필요합니다. A/S센터에 연락하십시오.</p></div>
+<div id="e-E5" hidden><h3>E5 룸콘 온도센서 이상<span class="tag">A/S 문의</span></h3><p>룸콘 점검과 교체가 필요합니다. A/S센터에 연락하십시오.</p></div>
+</div>
+<a class="row t" href="#cold"><span><b>물은 뜨거운데 바닥이 차가워요</b><small>펌프와 호스를 차례로 점검합니다</small></span></a>
+<a class="row t" href="#noheat"><span><b>켜졌는데 물이 안 데워져요</b><small>과열차단장치의 리셋버튼을 누릅니다</small></span></a>
+<p class="tip" style="margin-top:10px">A/S센터 전화번호는 보일러 문 안쪽 안내문 맨 아래에 있습니다. 홈페이지: www.easyy.co.kr</p>
+</div>
+<div id="p-care" hidden>
+<a class="row t" href="#water"><span><b>물 보충하기</b><small>수위가 낮아졌거나 E3가 떴을 때</small></span></a>
+<a class="row t" href="#season"><span><b>겨울과 여름에 할 일</b><small>동파 방지와 낙뢰 대비</small></span></a>
+<a class="row t" href="#install"><span><b>설치 상태와 용량 확인</b><small>설치 위치, 평수에 맞는 용량</small></span></a>
+<a class="row t" href="#combo"><span><b>온수 겸용 모델인 경우</b><small>가로로 긴 흰색 원통형 제품</small></span></a>
+<p class="tip">이지보일러 사용설명서를 바탕으로 개인이 정리한 자료이며, 제조사 공식 자료가 아닙니다. 제품 사양에 따라 실제와 다를 수 있으며, 설명서 원본이 우선합니다.</p>
+</div>
+</section>
+
+<style>
+.back{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:8px;height:46px;margin:0 calc(0px - var(--gx));padding:0 var(--gx);background:var(--bg);font-weight:600;font-size:16px;text-decoration:none}
+.back::before{content:"";width:9px;height:9px;border:solid var(--ink);border-width:0 0 2.5px 2.5px;transform:rotate(45deg)}
+.play{display:flex;flex-direction:column;height:100vh;height:100dvh;min-height:480px;max-height:920px}
+.bar{flex:none;display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;min-height:50px;padding:3px 0}
+.bar a{height:44px;display:flex;align-items:center}.bar a::before{content:"";width:9px;height:9px;margin-left:3px;border:solid var(--ink);border-width:0 0 2.5px 2.5px;transform:rotate(45deg)}
+.bar h1{font-size:17px;line-height:1.25;letter-spacing:-.01em}#u-n{font-size:15px;font-weight:700;color:var(--sub);white-space:nowrap;padding-left:10px}
+.say{background:var(--navy);color:#fff;border:1.5px solid var(--gold);border-radius:18px;padding:12px 16px;min-height:154px;margin:4px 0 8px;flex:none}
+.do{font-size:18px;line-height:1.4;font-weight:600}.mo{font-size:15px;line-height:1.45;color:#c9d2e3;margin-top:4px}.fb{font-size:14.5px;line-height:1.45;min-height:21px;color:#ffd23f;margin-top:8px}
+.nav{flex:none;display:grid;grid-template-columns:1fr auto 1fr;gap:8px;padding:10px 0 12px;background:var(--bg)}
+.nav button{min-height:50px;border-radius:14px;border:0;font:inherit;font-size:17px;font-weight:700;background:var(--card);color:var(--ink);cursor:pointer;touch-action:manipulation}
+#b-next{background:var(--ink);color:var(--bg)}#b-replay{padding:0 14px;font-size:15px;font-weight:600}.nav button:disabled{opacity:.35}
+#u-list{padding-left:1.4em}#u-list li{margin:0}#u-list button{display:block;width:100%;min-height:44px;padding:8px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+#u-list .cur{font-weight:700}#u-list .cur button::after{content:" · 지금 단계";color:var(--sub);font-weight:400;font-size:14px}
+.look{outline:2.5px solid #ffd23f;outline-offset:.2em;border-radius:.4em}
+.stage{flex:1 1 0;min-height:0;container-type:size;display:grid;place-items:center;background:linear-gradient(120deg,#bab9b5,#a09f9b);border-radius:20px;padding:10px 8px}
+.bezel{font-size:13px;font-size:clamp(8px,min(100cqh/25.9,100cqw/23.6),17px);width:min(100%,27em);background:#f4f4f2;border-radius:1.2em;padding:.62em;box-shadow:0 2px 7px #0005}
+.pan{background:#14162b;border-radius:.7em;padding:.92em .77em;box-shadow:inset 0 0 0 .3em #14162b,inset 0 0 0 .38em #8c7c44;display:grid;grid-template-columns:minmax(0,1fr) 3.7em;gap:.62em;color:#efe4d8;line-height:1.25}
+.face{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 4.15em;gap:.62em .46em;align-content:start;text-align:center}
+.lamp i{display:block;width:1em;height:1em;border-radius:50%;background:#4a4f63;margin:0 auto .38em;border:1px solid #8d93a6}
+.lamp.on i{background:#ff4a55;border-color:#ffc2c6;box-shadow:0 0 .7em .08em #ff4a55}
+.side{grid-column:3;grid-row:2/4;display:flex;flex-direction:column;justify-content:space-between;padding:1.2em 0 1.5em}
+.led svg{display:block;width:100%;height:3.7em;background:#1c0707;border:1px solid #7d2c22;border-radius:.23em;margin-bottom:.38em;padding:.46em}
+.cert{grid-column:1/-1;text-align:left;padding:.3em .3em 0}.cert i{display:block;height:.38em;border-radius:.23em;background:#363c57;margin-bottom:.46em;width:62%}.cert i:nth-child(2){width:48%}.cert i:nth-child(3){width:70%}.cert i:nth-child(4){width:55%}
+.pname{grid-column:1/-1;font-size:1.15em;font-weight:700;color:#b9a56a;letter-spacing:.08em}
+.keys{display:grid;gap:.31em;align-content:start}
+.keys button{font:inherit;font-size:1.15em;font-weight:600;width:3.08em;height:3.08em;border-radius:50%;border:2px solid #b9a56a;background:#1c4a33;color:#fff;padding:0;cursor:pointer;-webkit-user-select:none;user-select:none}
+.keys button:first-child{background:#c5272d}
+.keys button:active{transform:scale(.93)}
+.keys .next{outline:4px solid #ffd23f;outline-offset:2px}.keys .tap{animation:tap .5s}@keyframes tap{35%{transform:scale(.84);box-shadow:0 0 0 14px #ffd23f73}}
+.gcase{background:linear-gradient(120deg,#bab9b5,#a09f9b);border-radius:20px;padding:20px;display:flex;justify-content:center;gap:12px;margin-top:16px;color:#1b1b1d;font-weight:700;font-size:16px}
+.gcase .win{width:46px;height:150px;border-radius:23px;background:linear-gradient(#dcdcd9 50%,#8fc3e0 50%,#5aa3cc);box-shadow:inset 0 2px 6px #0006}
+.gcase ul{list-style:none;margin:0;padding:10px 0;display:flex;flex-direction:column;justify-content:space-between}
+.gcase li{margin:0;display:flex;align-items:center;gap:8px;height:16px;line-height:1}.gcase li::before{content:"";width:14px;height:3px;background:#1b1b1d}
+.pp{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:10px 0}.pp b{color:#d6341b}
+#v-use article{margin-top:12px}#v-use article>*+*{margin-top:12px}
+</style>
+<section id="v-use" hidden>
+<div class="play">
+<div class="bar"><a href="#home" aria-label="사용법 목록으로"></a><h1 id="u-t"></h1><span id="u-n"></span></div>
+<div class="say"><p class="do" id="s-do"></p><p class="mo" id="s-more"></p><p class="fb" id="s-fb" aria-live="polite"></p></div>
+<div class="stage"><div class="bezel"><div class="pan">
+<div class="face">
+<span class="lamp" id="l-heat"><i></i>히터동작</span><span class="lamp" id="l-pump"><i></i>펌프동작</span><span class="lamp" id="l-al"><i></i>경보</span>
+<div class="led"><svg id="d-w" viewBox="0 0 64 40"></svg>물온도</div><div class="led"><svg id="d-ws" viewBox="0 0 64 40"></svg>수온설정</div>
+<div class="side"><span class="lamp" id="l-mw"><i></i>수온동작</span><span class="lamp" id="l-p"><i></i>예약</span><span class="lamp" id="l-mr"><i></i>실내온도<br>동작</span></div>
+<div class="led"><svg id="d-r" viewBox="0 0 64 40"></svg>실내온도</div><div class="led"><svg id="d-rs" viewBox="0 0 64 40"></svg>실내온도설정<br>예약 설정</div>
+<div class="cert" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<p class="pname">이지보일러</p>
+</div>
+<div class="keys" id="keys"><button id="k-pw">전원</button><button id="k-sw">전환</button><button id="k-rv">예약</button><button id="k-up">올림</button><button id="k-dn">내림</button><button id="k-out">외출</button></div>
+</div></div></div>
+<div class="nav"><button id="b-prev">이전</button><button id="b-replay">다시 보기</button><button id="b-next">다음</button></div>
+</div>
+<div class="more">
+<h2>한눈에 보기</h2><ol id="u-list"></ol>
+<article id="a-room" hidden><p>평소에는 이 방법부터 써 보십시오.</p><p>‘실내온도’는 보일러 본체에 달린 센서가 잰 값입니다. 보일러가 방 밖에 있으면 실제 방 온도와 다를 수 있으며, 설명서는 이런 경우 방 안에 룸콘을 따로 달 수 있다고 안내합니다.</p><div class="box2"><b>왜 70℃ 이상인가요?</b><p>설명서의 기준은 “70℃ 이상”이고, 방 온도에 맞춰 쓸 때(실내온도동작)만 해당합니다. 설명서에는 “효율적인 난방효과”를 위해서라고만 적혀 있습니다.</p><p>물이 덜 뜨거우면 추운 날 방이 원하는 온도까지 잘 올라가지 않을 수 있습니다. (설명서에 없어 덧붙인 설명입니다.)</p></div></article>
+<article id="a-floor" hidden><div class="box2"><b>왜 펌프가 계속 도나요?</b><p>설명서에 따르면 물 온도에 맞춰 쓸 때(수온동작)는 펌프가 계속 돕니다. 물이 설정한 온도가 되면 히터만 꺼지고, 식으면 다시 켜집니다. 펌프 소리가 계속 나도 고장이 아닙니다.</p><p>방 온도는 따지지 않으므로 방이 더워져도 멈추지 않습니다. 더우면 ‘수온설정’ 숫자를 직접 낮추십시오. (설명서에 없어 덧붙인 설명입니다.)</p></div></article>
+<article id="a-power" hidden><p>오랜만에 켤 때는 배관 밸브가 열려 있는지, 물이 ‘적정수위’까지 있는지 먼저 보십시오.</p><div class="box2"><b>왜 켜자마자 펌프가 돌다 멈추나요?</b><p>설명서에 따르면 처음 켤 때 펌프가 3번 돌다 멈추면서 보일러 안의 공기를 빼고 스스로 점검합니다. 히터 램프도 깜빡입니다. 고장이 아니니 기다리시면 됩니다.</p><p>공기가 차 있으면 물이 잘 돌지 않아 바닥이 덜 따뜻할 수 있습니다. (설명서에 없어 덧붙인 설명입니다.)</p></div></article>
+<article id="a-away" hidden><div class="box2"><b>왜 끄지 않고 18℃로 두나요?</b><p>설명서에는 외출을 누르면 물을 18℃로 유지한다고만 적혀 있고, 이유는 나와 있지 않습니다.</p><p>겨울에 완전히 끄면 물이 얼어 배관이 터질 수 있고, 돌아왔을 때 다시 데우는 데도 오래 걸립니다. (설명서에 없어 덧붙인 설명입니다.)</p></div></article>
+<article id="a-later" hidden><div class="box2"><b>왜 네 번 눌러야 하나요?</b><p>설명서에 따르면 예약 버튼 하나로 네 가지를 고릅니다. P1, P2, P3은 잠깐씩 켜는 기능이고, 네 번째인 P4가 나중에 켜는 기능입니다. 한 번 더 누르면 예약이 취소됩니다.</p><p>설명서에 숫자의 단위가 없어 3은 3시간으로 보고 적었습니다. 처음 쓰실 때 한 번 확인해 보십시오.</p></div></article>
+<article id="a-interval" hidden><div class="pp"><b>P1</b><span>30분마다 10분씩 켜짐</span><b>P2</b><span>1시간마다 15분씩 켜짐</span><b>P3</b><span>2시간마다 20분씩 켜짐</span></div><div class="box2"><b>왜 잠깐씩만 켜나요?</b><p>설명서에는 켜지는 간격과 시간만 적혀 있고, 언제 쓰면 좋은지는 나와 있지 않습니다.</p><p>많이 춥지 않거나 방을 가끔 쓸 때, 바닥이 다 식지 않을 만큼만 데우는 용도로 보시면 됩니다. P1이 가장 자주 켜지고 P3이 가장 드물게 켜집니다. 추운 날에는 방이 덜 따뜻할 수 있습니다. (설명서에 없어 덧붙인 설명입니다.)</p></div></article>
+<p class="tip">조작부 그림은 실제 조작부의 배치를 따라 그린 설명용 모형이며 실제 보일러는 움직이지 않습니다. 버튼을 직접 눌러 보셔도 됩니다. 인증 표시와 상표는 생략했고, 온도 변화는 빠르게 재생됩니다. 방 안에 별도 룸콘을 연결한 경우 보일러 본체 버튼은 작동하지 않으므로 룸콘에서 조작하십시오.</p>
+</div>
+</section>
+
+<style>
+.warn{background:var(--warn);border-radius:16px;padding:14px 16px;margin:16px 0;font-size:16px}
+</style>
+<section id="v-cold" hidden>
+<a class="back" href="#errors">에러·고장</a>
+<h1>물은 뜨거운데 바닥이 차가울 때</h1>
+<p class="warn"><b>펌프 마개나 보일러 문을 열기 전에</b> 전원을 끄고 차단기를 내린 뒤 충분히 식히십시오. 내부에 220V 단자가 드러나 있고 물이 최고 85℃까지 올라갑니다. 2번의 펌프 단수 조절만은 회전음을 들어야 하므로, 문을 닫은 채 옆면 구멍으로 합니다. (설명서에 없는 안전 보충 사항입니다.)</p>
+<ol><li>배관 밸브가 열려 있는지 확인합니다.</li><li>보일러 왼쪽 옆면, 문고리 아래 구멍 안의 빨간 스위치를 일자드라이버로 1단에서 2단으로 ‘딸깍’ 돌리고 펌프 도는 소리를 듣습니다. 안 돌면 3단으로 올립니다.</li><li>펌프는 도는데 차갑다면 호스가 꺾이거나 막히지 않았는지 봅니다.</li><li>펌프가 계속 안 돌면 이물질이 낀 것일 수 있습니다. 차단기를 내리고 식힌 뒤, 빨간 스위치 아래 둥근 금속마개를 일자드라이버로 열고 안쪽 흰 중심축의 홈을 좌우로 돌려 풀어줍니다. 이때 물이 나옵니다. 마개를 닫고 물을 채운 뒤 다시 켭니다.</li></ol>
+<p class="tip">그래도 해결되지 않으면 A/S센터로 연락하십시오. 전화번호는 보일러 문 안쪽 안내문 맨 아래에 있습니다.</p>
+</section>
+
+<section id="v-noheat" hidden>
+<a class="back" href="#errors">에러·고장</a>
+<h1>전원은 켜졌는데 물이 안 데워질 때</h1>
+<p class="warn"><b>보일러 문을 열기 전에</b> 전원을 끄고 차단기를 내린 뒤 충분히 식히십시오. 내부에 220V 단자가 드러나 있고 물이 최고 85℃까지 올라갑니다. (설명서에 없는 안전 보충 사항입니다.)</p>
+<ol><li>과열차단장치가 작동해 히터 전원이 끊긴 상태일 수 있습니다.</li><li>차단기를 내리고 보일러를 식힙니다.</li><li>문을 열고 히터 앞면에 붙은 과열차단장치 가운데의 리셋버튼을 누릅니다.</li><li>문을 닫고 전원을 켭니다. 다시 끊기면 반복해서 누르지 말고 A/S에 문의하십시오.</li></ol>
+<p class="tip">그래도 해결되지 않으면 A/S센터로 연락하십시오. 전화번호는 보일러 문 안쪽 안내문 맨 아래에 있습니다.</p>
+</section>
+
+<section id="v-water" hidden>
+<a class="back" href="#care">관리·설치</a>
+<h1>물 보충하기</h1>
+<div class="gcase" role="img" aria-label="보일러 앞면 수위 표시창 그림. 물이 적정수위까지 차 있음"><div class="win"></div><ul><li>고수위</li><li></li><li>적정수위</li><li></li><li>저수위</li></ul></div>
+<ol style="margin-top:16px"><li>앞면 수위 표시창에서 물이 저수위로 내려갔는지 봅니다.</li><li>윗면의 물통 뚜껑을 엽니다. 가동 직후라면 식힌 뒤 여십시오.</li><li>넘치지 않게 천천히 부어 <b>적정수위</b>를 맞추고 뚜껑을 닫습니다.</li></ol>
+<div class="box2"><b>수돗물이나 정제수만 사용하십시오</b><p>지하수는 사용할 수 없습니다. 처음 물을 채울 때는 E3 경보음이 울리는 것이 정상이며, 바닥 호스까지 차서 더 들어가지 않을 때까지 붓습니다.</p></div>
+</section>
+
+<section id="v-season" hidden>
+<a class="back" href="#care">관리·설치</a>
+<h1>겨울과 여름에 할 일</h1>
+<div class="box2" style="background:var(--cool)"><h3>겨울: 전원을 뽑지 마십시오</h3><ul style="margin-top:8px"><li>실내온도가 7℃ 이하로 내려가면 동파방지 기능으로 자동 가동하고, 7℃ 이상이 되면 멈춥니다. 전원이 연결되어 있어야만 작동합니다.</li><li>본체와 배관은 반드시 보온하십시오.</li><li>낮은 온도로 계속 가동하거나 친환경 부동액을 사용할 수 있습니다.</li></ul></div>
+<div class="box2" style="background:var(--warn)"><h3>여름: 전원을 차단하십시오</h3><ul style="margin-top:8px"><li>낙뢰 피해를 막기 위해, 사용하지 않는 하절기에는 전원 연결을 끊어 두십시오.</li><li>추워지기 전에 다시 연결하고 수위를 확인하십시오.</li></ul></div>
+</section>
+
+<style>
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:10px 6px;border-bottom:1px solid var(--line)}th{font-weight:700;color:var(--sub);font-size:14px}td:first-child{font-weight:700;white-space:nowrap}
+@media(min-width:880px){main{max-width:980px}
+#v-use{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);column-gap:56px;align-items:start}.play{max-height:760px}#v-use .more{padding-top:44px}#v-home{display:block;min-height:0}
+#v-cold,#v-noheat,#v-water,#v-season,#v-install,#v-combo{max-width:640px}#p-home{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:auto;column-gap:48px}.row{--c:56px}#p-errors,#p-care{max-width:640px}}
+</style>
+<section id="v-install" hidden>
+<a class="back" href="#care">관리·설치</a>
+<h1>설치 상태와 용량 확인</h1>
+<ul style="margin-top:16px"><li>실내용입니다. 실외라면 비 가림과 보온이 필요합니다.</li><li>건조하고 통풍되는 벽면에 수직으로 걸고, 좌우 30cm 정도를 비웁니다.</li><li>난방 배관보다 <b>높은 위치</b>에 있어야 합니다.</li><li>정격용량에 맞는 전용 전기배선, 차단기, 콘센트를 사용합니다. 멀티탭은 쓰지 마십시오(안전 보충).</li><li>아래쪽 연결구는 뒷줄이 나가는 물(출수구), 앞줄이 돌아오는 물(입수구)입니다.</li><li>어린이, 노약자, 외부인이 문을 열거나 만지지 않게 하십시오.</li></ul>
+<h2>EASY-100 (220V) 용량별 난방면적</h2>
+<table><thead><tr><th>용량</th><th>건식난방</th><th>습식난방</th></tr></thead><tbody id="cap"></tbody></table>
+<p class="tip">건물 구조와 단열 상태에 따라 달라질 수 있습니다. 우리 집 용량보다 방이 넓으면 고장이 아니어도 덜 따뜻할 수 있습니다.</p>
+</section>
+
+<section id="v-combo" hidden>
+<a class="back" href="#care">관리·설치</a>
+<h1>온수 겸용 모델인 경우</h1>
+<p style="margin:14px 0 18px">가로로 긴 흰색 원통형이면 온수·난방 겸용(EASY-300, 50L, 3kW)입니다. 이 페이지의 조작부 그림과 다르며, 아래쪽 버튼 4개(전원, 설정, 올림, 내림)로 조작합니다. 설정 버튼으로 온도와 시간 중 바꿀 항목을 고르고 올림·내림으로 맞춥니다.</p>
+<table><thead><tr><th>가열 모드</th><th>동작</th></tr></thead><tbody><tr><td>일인샤워</td><td>50% 가열, 1명 샤워용</td></tr><tr><td>가족샤워</td><td>최대전력 3kW, 2인 이상 샤워용</td></tr><tr><td>3D패턴가열</td><td>최대전력 3kW</td></tr><tr><td>보온가열</td><td>절반 전력으로 물 온도 유지</td></tr><tr><td>에너지절약</td><td>절약모드 유지</td></tr></tbody></table>
+<p class="tip">표준가열은 설명서에 설명이 비어 있습니다. 또한 설명서는 EASY-300을 한 곳에서는 ‘단상 220V 온수 겸용’, 다른 곳에서는 ‘삼상 380V 전용’으로 적고 있으므로, 전압은 제품에 붙은 명판으로 확인하십시오.</p>
+</section>
+</main>
+
+<script>{
+const $=i=>document.getElementById(i);
+$('cap').innerHTML=[['1kW','2~3평','2평'],['1.5kW','3~4평','3평'],['2kW','4~5평','4평'],['2.5kW','5~6평','5평'],['3kW','6~7평','6평'],['3.5kW','7~8평','7평'],['4kW','8~9평','8평'],['5kW','10~12평','10평'],['6kW','12~14평','12평']].map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
+// 7세그먼트: a b c d e f g
+const G={0:'abcdef',1:'bc',2:'abged',3:'abgcd',4:'fgbc',5:'afgcd',6:'afgedc',7:'abc',8:'abcdefg',9:'abcdfg',P:'abefg',F:'aefg',E:'adefg',' ':''};
+const R={a:[4,0,16,4],b:[20,3,4,15],c:[20,22,4,15],d:[4,36,16,4],e:[0,22,4,15],f:[0,3,4,15],g:[4,18,16,4]};
+const seg=(el,v)=>{const t=String(v).padStart(2,v===''?' ':'0');el.innerHTML=[...t].map((c,i)=>Object.keys(R).map(k=>{const[x,y,w,h]=R[k];return`<rect x="${x+4+i*32}" y="${y}" width="${w}" height="${h}" rx="1.5" fill="${G[c].includes(k)?'#ff5a48':'#451518'}"/>`}).join('')).join('')};
+for(const el of document.querySelectorAll('svg[data-s]'))seg(el,el.dataset.s);
+const base={on:true,boot:0,mode:'w',water:64,wset:65,room:20,rset:20,p:0,hrs:1,set:false,out:false,n:0};
+// 단계 하나 = 설명(do, more) + 그때 누르는 버튼(keys) + 눈여겨볼 곳(look)
+const ST={
+ room:{init:{wset:67},steps:[
+  {do:'먼저 ‘수온동작’ 램프가 켜져 있는지 봅니다',more:'꺼져 있으면 전환을 눌러 켭니다.',keys:[],look:['l-mw']},
+  {do:'올림을 눌러 ‘수온설정’을 70 이상으로 올립니다',more:'바닥으로 보낼 물을 이만큼 데운다는 뜻입니다.',keys:['up','up','up'],look:['d-ws']},
+  {do:'전환을 눌러 ‘실내온도동작’ 램프를 켭니다',more:'이제부터 방 온도를 기준으로 돕니다.',keys:['sw'],look:['l-mr']},
+  {do:'올림·내림으로 ‘실내온도설정’을 원하는 온도에 맞춥니다',more:'22로 두면 방이 22도가 될 때까지 돕니다. 40까지 올릴 수 있습니다.',keys:['up','up'],hi:['up','dn'],look:['d-rs']}]},
+ floor:{init:{mode:'r'},steps:[
+  {do:'전환을 눌러 ‘수온동작’ 램프를 켭니다',more:'이미 켜져 있으면 누르지 않아도 됩니다.',keys:['sw'],look:['l-mw']},
+  {do:'올림·내림으로 ‘수온설정’ 숫자를 바꿉니다',more:'높일수록 바닥이 뜨거워집니다. 85까지 올릴 수 있습니다.',keys:['up','up','up'],hi:['up','dn'],look:['d-ws']}]},
+ power:{init:{on:false},steps:[
+  {do:'전원을 누르면 켜집니다',more:'처음에는 펌프가 3번 돌다 멈추며 스스로 점검합니다.',keys:['pw'],look:['l-pump']},
+  {do:'전원을 한 번 더 누르면 꺼집니다',more:'끌 때도 같은 버튼입니다.',keys:['pw'],look:[]}]},
+ away:{init:{},steps:[
+  {do:'나갈 때 외출을 누릅니다',more:'화면에 F7이 뜨고 물을 18도로만 유지합니다.',keys:['out'],look:['d-rs','d-ws']},
+  {do:'돌아와서 외출을 한 번 더 누릅니다',more:'나가기 전 설정으로 돌아갑니다.',keys:['out'],look:['d-rs','d-ws']}]},
+ later:{init:{},steps:[
+  {do:'예약을 네 번 누릅니다',more:'누를 때마다 P1, P2, P3으로 바뀌다가 P4가 뜹니다.',keys:['rv','rv','rv','rv'],look:['d-rs']},
+  {do:'올림·내림으로 몇 시간 뒤에 켤지 정합니다',more:'3으로 맞추면 3시간 뒤에 켜져서 예약 전 설정대로 돕니다.',keys:['up','up','up'],hi:['up','dn'],look:['d-rs']}]},
+ interval:{init:{},steps:[
+  {do:'예약을 한 번 누릅니다',more:'P1이 뜹니다. 30분마다 10분씩 켜집니다.',keys:['rv'],look:['d-rs']},
+  {do:'한 번 더 누르면 P2로 바뀝니다',more:'1시간마다 15분씩 켜집니다.',keys:['rv'],look:['d-rs']},
+  {do:'한 번 더 누르면 P3으로 바뀝니다',more:'2시간마다 20분씩 켜집니다. 원하는 표시에서 멈추면 됩니다.',keys:['rv'],look:['d-rs']},
+  {do:'그만두려면 예약을 계속 누릅니다',more:'P4를 지나 표시가 사라지면 해제된 것입니다.',keys:['rv','rv'],look:['d-rs']}]}};
+let s={...base},cur=null,hi=[],look=[],timers=[];
+const run=()=>s.on&&!s.boot&&s.p!==4;
+const wt=()=>s.out?18:s.wset;
+const pump=()=>s.boot?s.boot%2===0:run()&&(s.out||s.mode==='w'||s.room<s.rset);
+const heat=()=>s.boot?s.boot%2===1:run()&&pump()&&s.water<wt();
+const LK=['l-heat','l-pump','l-al','l-mw','l-p','l-mr','d-w','d-ws','d-r','d-rs'];
+const spot=id=>id[0]==='d'?$(id).parentNode:$(id);
+const draw=()=>{
+ const o=s.on;seg($('d-w'),o?s.water:'');seg($('d-ws'),o?wt():'');seg($('d-r'),o?s.room:'');
+ seg($('d-rs'),!o?'':s.out?'F7':s.p===4&&s.set?s.hrs:s.p?'P'+s.p:s.rset);
+ const L={heat:heat(),pump:pump(),al:false,mw:o&&(s.mode==='w'||s.out),mr:o&&s.mode==='r'&&!s.out,p:o&&s.p>0};
+ for(const k in L)$('l-'+k).classList.toggle('on',L[k]);
+ for(const b of $('keys').children)b.classList.toggle('next',hi.includes(b.id.slice(2)));
+ for(const id of LK)spot(id).classList.toggle('look',look.includes(id))};
+const fb=m=>{$('s-fb').textContent=m};
+const P=['예약이 해제되었습니다.','P1: 30분마다 10분씩 켜집니다.','P2: 1시간마다 15분씩 켜집니다.','P3: 2시간마다 20분씩 켜집니다.','P4: 정한 시간 뒤에 켜집니다.'];
+const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+const press=(k,quiet)=>{let m='';
+ if(k==='pw'){s.on=!s.on;s.p=0;s.out=false;s.boot=s.on?6:0;m=s.on?'켜졌습니다. 스스로 점검하는 중입니다.':'꺼졌습니다.'}
+ else if(!s.on)m='전원이 꺼져 있습니다.';
+ else if(s.boot)m='점검 중입니다. 잠시 기다리십시오.';
+ else if(k==='out'){s.out=!s.out;s.p=0;m=s.out?'외출 상태: 물을 18℃로 유지합니다.':'외출 해제: 이전 설정으로 돕니다.'}
+ else if(s.out)m='외출 상태입니다. 외출을 누르면 풀립니다.';
+ else if(k==='sw'){s.mode=s.mode==='w'?'r':'w';m=s.mode==='w'?'물 온도 기준으로 돕니다.':'방 온도 기준으로 돕니다.'}
+ else if(k==='rv'){s.p=(s.p+1)%5;s.set=false;m=P[s.p]}
+ else{const d=k==='up'?1:-1;
+  if(s.p===4){s.hrs=cl(s.hrs+(s.set?d:0),1,24);s.set=true;m=`${s.hrs}시간 뒤에 켜집니다.`}
+  else if(s.p)m='예약 중에는 온도를 바꿀 수 없습니다.';
+  else if(s.mode==='w'){s.wset=cl(s.wset+d,18,85);m=`수온설정 ${s.wset}℃`+(s.wset===85?' (최대)':'')}
+  else{s.rset=cl(s.rset+d,5,40);m=`실내온도설정 ${s.rset}℃`+(s.rset===40?' (최대)':'')}}
+ if(!quiet){fb(m);draw()}};
+const tap=k=>{const b=$('k-'+k);b.classList.remove('tap');void b.offsetWidth;b.classList.add('tap')};
+const stop=()=>{timers.forEach(clearTimeout);timers=[]};
+// i번째 단계: 앞 단계까지 마친 상태로 맞춘 뒤, 이 단계의 버튼을 차례로 눌러 보여 준다
+const show=i=>{stop();const sc=ST[cur.k],st=sc.steps[i],n=sc.steps.length;cur.i=i;
+ s={...base,...sc.init};for(const p of sc.steps.slice(0,i))for(const k of p.keys){press(k,1);s.boot=0}
+ $('u-n').textContent=`${i+1} / ${n}`;$('s-do').textContent=st.do;$('s-more').textContent=st.more;
+ fb(st.keys.length?'잠시 후 버튼을 눌러서 보여 드립니다.':'노란 테두리로 표시한 곳을 보십시오.');
+ hi=st.hi||[...new Set(st.keys)];look=st.look;
+ $('b-prev').disabled=!i;$('b-next').textContent=i<n-1?'다음':'처음부터';
+ [...$('u-list').children].forEach((li,j)=>li.classList.toggle('cur',j===i));
+ draw();
+ st.keys.forEach((k,j)=>timers.push(setTimeout(()=>{tap(k);press(k)},1000+j*750)))};
+$('b-prev').onclick=()=>show(cur.i-1);
+$('b-next').onclick=()=>show((cur.i+1)%ST[cur.k].steps.length);
+$('b-replay').onclick=()=>show(cur.i);
+$('codes').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('e-none').hidden=true;
+ for(const c of $('codes').children){const on=c===b;c.setAttribute('aria-pressed',on);$('e-'+c.dataset.e).hidden=!on}};
+$('u-list').onclick=e=>{const b=e.target.closest('button');if(b){show(+b.dataset.i);scrollTo(0,0)}};
+for(const b of $('keys').children)b.onclick=()=>{stop();press(b.id.slice(2))};
+const TAB={home:'사용법',errors:'에러·고장',care:'관리·설치'},UP={cold:'errors',noheat:'errors',water:'care',season:'care',install:'care',combo:'care'};
+let last='';
+const go=()=>{const k=location.hash.slice(1),u=Object.hasOwn(ST,k),v=u?'use':Object.hasOwn(UP,k)?k:'home';
+ for(const n of['home','use',...Object.keys(UP)])$('v-'+n).hidden=n!==v;
+ if(v==='home'){const t=Object.hasOwn(TAB,k)?k:'home';for(const n in TAB){$('p-'+n).hidden=n!==t;$('tb-'+n).setAttribute('aria-current',n===t?'page':'false')}last=t}
+ else if(!u){const from=Object.hasOwn(TAB,last)?last:UP[k],a=document.querySelector(`#v-${k} .back`);a.href='#'+from;a.textContent=TAB[from]}
+ scrollTo(0,0);
+ if(u){for(const j in ST)$('a-'+j).hidden=j!==k;cur={k,i:0};
+  $('u-t').textContent=document.querySelector(`a[href="#${k}"] b`).textContent;
+  $('u-list').innerHTML=ST[k].steps.map((t,i)=>`<li><button data-i="${i}">${t.do}</button></li>`).join('');show(0)}
+ else{stop();cur=null}};
+addEventListener('hashchange',go);go();
+setInterval(()=>{if(!cur)return;s.n++;
+ if(s.boot){s.boot--;if(!s.boot)fb('점검이 끝나 정상으로 돕니다.')}
+ else if(s.on){const t=wt();if(heat())s.water++;else if(s.water>t&&s.n%2)s.water--;if(s.mode==='r'&&pump()&&!s.out&&s.n%5===0)s.room++}
+ draw()},700);
+}</script>
+</body></html>
